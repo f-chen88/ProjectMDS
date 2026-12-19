@@ -1,0 +1,5 @@
+cvxpy
+ecos
+numpy
+matplotlib
+jupyter

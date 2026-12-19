@@ -1,0 +1,4 @@
+.DS_Store
+*.png
+sdp_scs_compiled.pkl
+.ipynb_checkpoints/
